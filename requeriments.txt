@@ -1,0 +1,28 @@
+# --- API & Framework ---
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+
+# --- Base de Datos ---
+SQLAlchemy==2.0.29
+psycopg2-binary==2.9.9
+
+# --- Configuración y Entorno ---
+pydantic==2.7.0
+pydantic-settings==2.3.0
+python-dotenv==1.0.1
+
+# --- Scraping ---
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# --- ETL & Procesamiento ---
+pandas==2.2.2
+numpy==1.26.4
+
+# --- Machine Learning (para tus predicciones futuras) ---
+scikit-learn==1.4.0
+
+# --- Extras útiles ---
+tqdm==4.66.2
+python-dateutil==2.9.0

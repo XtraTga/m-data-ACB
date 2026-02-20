@@ -1,0 +1,23 @@
+# Entorno virtual
+venv/
+
+# Carpetas de datos y documentación
+data/
+docs/
+
+# Cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Variables de entorno privadas
+.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Ficheros temporales
+*.tmp
+*.log
